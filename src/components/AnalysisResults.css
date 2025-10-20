@@ -1,0 +1,56 @@
+.analysis-results {
+  background: #2d2d2d;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 20px 0;
+  border: 1px solid #333;
+}
+
+.analysis-results h3 {
+  color: #61dafb;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #444;
+  padding-bottom: 10px;
+}
+
+.result-section {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #3d3d3d;
+  border-radius: 5px;
+  border-left: 4px solid #61dafb;
+}
+
+.result-section h4 {
+  color: #f8f8f2;
+  margin: 0 0 10px 0;
+  display: flex;
+  align-items: center;
+}
+
+.result-section h4::before {
+  margin-right: 8px;
+}
+
+.result-section ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.result-section li {
+  color: #f8f8f2;
+  margin-bottom: 5px;
+  line-height: 1.4;
+}
+
+.result-section p {
+  color: #f8f8f2;
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* Quality badges */
+.result-section:nth-child(2) h4 { color: #50fa7b; } /* Quality */
+.result-section:nth-child(3) h4 { color: #8be9fd; } /* Suggestions */
+.result-section:nth-child(4) h4 { color: #ffb86c; } /* Issues */
+.result-section:nth-child(5) h4 { color: #bd93f9; } /* Best Practices */
